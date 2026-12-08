@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "date": "2026-12-07",
+    "end_date": "2026-12-08",
+    "start": null,
+    "end": null,
+    "title": "MATANTICIP",
+    "notes": "",
+    "uid": "2026-12-07-allday-MATANTICIP@effiplan-html"
+  },
+  {
+    "date": "2026-12-08",
+    "end_date": "2026-12-09",
+    "start": null,
+    "end": null,
+    "title": "MATANTICIP",
+    "notes": "",
+    "uid": "2026-12-08-allday-MATANTICIP@effiplan-html"
+  },
+  {
+    "date": "2026-12-09",
+    "end_date": "2026-12-10",
+    "start": null,
+    "end": null,
+    "title": "MATANTICIP",
+    "notes": "",
+    "uid": "2026-12-09-allday-MATANTICIP@effiplan-html"
+  },
+  {
+    "date": "2026-12-10",
+    "end_date": "2026-12-11",
+    "start": null,
+    "end": null,
+    "title": "MATANTICIP",
+    "notes": "",
+    "uid": "2026-12-10-allday-MATANTICIP@effiplan-html"
+  },
+  {
+    "date": "2026-12-11",
+    "end_date": "2026-12-12",
+    "start": null,
+    "end": null,
+    "title": "MATANTICIP",
+    "notes": "",
+    "uid": "2026-12-11-allday-MATANTICIP@effiplan-html"
+  }
+]
